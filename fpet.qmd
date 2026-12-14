@@ -16,7 +16,7 @@ This work was supported, in whole or in part, by the Gates Foundation (INV-00844
 
 # References
 
-- FPET overview: L. Alkema, H. Susmann, E. Ray, S. Mooney, N. Cahill, K. Bietsch, A. Jayachandran, et al. (2024). Bayesian Statistical Modeling in Action for Estimation and Forecasting in Low- and Middle-income Countries: The Case of the Family Planning Estimation Tool. See <https://doi.org/10.48550/arXiv.2501.00007>.
+- FPET overview: L. Alkema, H. Susmann, E. Ray, S. Mooney, N. Cahill, K. Bietsch, A. Jayachandran, et al. (2026). Bayesian Statistical Modeling in Action for Estimation and Forecasting in Low- and Middle-income Countries: The Case of the Family Planning Estimation Tool. Statistics and Public Policy 13 (1): 2735367. <https://doi.org/10.1080/2330443X.2026.2735367>.
 
 - Use of service statistics data (Estimated modern use): S. Mooney, L. Alkema, E. Sonneveldt, K. Bietsch, J. Williamson, N. Cahill (2024). Enhancing the Use of Family Planning Service Statistics Using a Bayesian Modelling Approach to Inform Estimates of Modern Contraceptive Use in Low- and Middle-Income Countries. See <https://doi.org/10.48550/arXiv.2412.08606>.
 
